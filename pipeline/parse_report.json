@@ -1,12 +1,12 @@
 {
   "dollariraqi": {
-    "posts": 6550,
-    "posts_with_readings": 4523,
-    "match_rate": 0.6905,
-    "readings": 12885,
-    "borsa_days": 1466,
+    "posts": 6552,
+    "posts_with_readings": 4525,
+    "match_rate": 0.6906,
+    "readings": 12891,
+    "borsa_days": 1467,
     "by_matcher": {
-      "dollariraqi:city_table": 4476,
+      "dollariraqi:city_table": 4478,
       "dollariraqi:direct_scale_2021": 41,
       "dollariraqi:general_market": 6
     },
@@ -20,13 +20,13 @@
     }
   },
   "iqborsa": {
-    "posts": 9356,
-    "posts_with_readings": 4791,
-    "match_rate": 0.5121,
-    "readings": 5404,
-    "borsa_days": 853,
+    "posts": 9361,
+    "posts_with_readings": 4793,
+    "match_rate": 0.512,
+    "readings": 5406,
+    "borsa_days": 854,
     "by_matcher": {
-      "iqborsa:city_line": 3679,
+      "iqborsa:city_line": 3681,
       "iqborsa:bare_number": 403,
       "iqborsa:dollar_label": 397,
       "iqborsa:bare_buy_sell": 252,
@@ -35,7 +35,7 @@
       "iqborsa:buy_sell_block": 12
     },
     "dropped": {
-      "no_match": 3730,
+      "no_match": 3733,
       "breaking_news": 221,
       "gold_post": 142,
       "mailbag": 131,
@@ -49,13 +49,13 @@
     }
   },
   "dollar_price": {
-    "posts": 5565,
-    "posts_with_readings": 3527,
-    "match_rate": 0.6338,
-    "readings": 8715,
-    "borsa_days": 2075,
+    "posts": 5569,
+    "posts_with_readings": 3530,
+    "match_rate": 0.6339,
+    "readings": 8718,
+    "borsa_days": 2076,
     "by_matcher": {
-      "dollar_price:city_table": 2476,
+      "dollar_price:city_table": 2479,
       "dollar_price:city_buy_sell": 1014,
       "dollar_price:narrative_2017": 27,
       "dollar_price:city_table_truncated": 7,
@@ -66,7 +66,7 @@
       "phone_ad": 447,
       "empty": 411,
       "job_ad": 240,
-      "discarded_city": 113,
+      "discarded_city": 114,
       "self_promo": 6,
       "product_ad": 3,
       "campaign": 1
@@ -78,11 +78,11 @@
       "dollariraqi",
       "iqborsa"
     ],
-    "city_day_rows": 9341,
-    "corroborated_rows": 3765,
+    "city_day_rows": 9344,
+    "corroborated_rows": 3768,
     "screened_rows": 15,
     "validation_days": 607,
-    "dataset_days": 1525,
+    "dataset_days": 1526,
     "median_spread_pct_when_multi": 0.071
   }
 }
