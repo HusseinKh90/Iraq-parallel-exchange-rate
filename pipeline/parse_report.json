@@ -1,12 +1,12 @@
 {
   "dollariraqi": {
-    "posts": 6557,
-    "posts_with_readings": 4530,
+    "posts": 6558,
+    "posts_with_readings": 4531,
     "match_rate": 0.6909,
-    "readings": 12906,
-    "borsa_days": 1470,
+    "readings": 12909,
+    "borsa_days": 1471,
     "by_matcher": {
-      "dollariraqi:city_table": 4483,
+      "dollariraqi:city_table": 4484,
       "dollariraqi:direct_scale_2021": 41,
       "dollariraqi:general_market": 6
     },
@@ -20,13 +20,13 @@
     }
   },
   "iqborsa": {
-    "posts": 9369,
-    "posts_with_readings": 4799,
+    "posts": 9374,
+    "posts_with_readings": 4801,
     "match_rate": 0.5122,
-    "readings": 5412,
-    "borsa_days": 857,
+    "readings": 5414,
+    "borsa_days": 858,
     "by_matcher": {
-      "iqborsa:city_line": 3687,
+      "iqborsa:city_line": 3689,
       "iqborsa:bare_number": 403,
       "iqborsa:dollar_label": 397,
       "iqborsa:bare_buy_sell": 252,
@@ -35,10 +35,10 @@
       "iqborsa:buy_sell_block": 12
     },
     "dropped": {
-      "no_match": 3735,
+      "no_match": 3737,
       "breaking_news": 221,
       "gold_post": 142,
-      "mailbag": 131,
+      "mailbag": 132,
       "attributed_news": 108,
       "discarded_city": 79,
       "cross_promo": 74,
@@ -49,13 +49,13 @@
     }
   },
   "dollar_price": {
-    "posts": 5578,
-    "posts_with_readings": 3537,
-    "match_rate": 0.6341,
-    "readings": 8725,
-    "borsa_days": 2079,
+    "posts": 5579,
+    "posts_with_readings": 3538,
+    "match_rate": 0.6342,
+    "readings": 8726,
+    "borsa_days": 2080,
     "by_matcher": {
-      "dollar_price:city_table": 2486,
+      "dollar_price:city_table": 2487,
       "dollar_price:city_buy_sell": 1014,
       "dollar_price:narrative_2017": 27,
       "dollar_price:city_table_truncated": 7,
@@ -78,11 +78,11 @@
       "dollariraqi",
       "iqborsa"
     ],
-    "city_day_rows": 9353,
-    "corroborated_rows": 3775,
+    "city_day_rows": 9356,
+    "corroborated_rows": 3776,
     "screened_rows": 15,
     "validation_days": 607,
-    "dataset_days": 1529,
-    "median_spread_pct_when_multi": 0.071
+    "dataset_days": 1530,
+    "median_spread_pct_when_multi": 0.074
   }
 }
