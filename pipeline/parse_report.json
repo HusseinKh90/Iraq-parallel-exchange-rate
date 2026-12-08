@@ -1,12 +1,12 @@
 {
   "dollariraqi": {
-    "posts": 6562,
-    "posts_with_readings": 4535,
+    "posts": 6563,
+    "posts_with_readings": 4536,
     "match_rate": 0.6911,
-    "readings": 12921,
-    "borsa_days": 1472,
+    "readings": 12924,
+    "borsa_days": 1473,
     "by_matcher": {
-      "dollariraqi:city_table": 4488,
+      "dollariraqi:city_table": 4489,
       "dollariraqi:direct_scale_2021": 41,
       "dollariraqi:general_market": 6
     },
@@ -20,13 +20,13 @@
     }
   },
   "iqborsa": {
-    "posts": 9381,
-    "posts_with_readings": 4805,
+    "posts": 9385,
+    "posts_with_readings": 4807,
     "match_rate": 0.5122,
-    "readings": 5418,
-    "borsa_days": 859,
+    "readings": 5420,
+    "borsa_days": 860,
     "by_matcher": {
-      "iqborsa:city_line": 3693,
+      "iqborsa:city_line": 3695,
       "iqborsa:bare_number": 403,
       "iqborsa:dollar_label": 397,
       "iqborsa:bare_buy_sell": 252,
@@ -35,7 +35,7 @@
       "iqborsa:buy_sell_block": 12
     },
     "dropped": {
-      "no_match": 3740,
+      "no_match": 3742,
       "breaking_news": 221,
       "gold_post": 142,
       "mailbag": 132,
@@ -49,20 +49,20 @@
     }
   },
   "dollar_price": {
-    "posts": 5588,
-    "posts_with_readings": 3544,
+    "posts": 5590,
+    "posts_with_readings": 3545,
     "match_rate": 0.6342,
-    "readings": 8732,
-    "borsa_days": 2081,
+    "readings": 8733,
+    "borsa_days": 2082,
     "by_matcher": {
-      "dollar_price:city_table": 2493,
+      "dollar_price:city_table": 2494,
       "dollar_price:city_buy_sell": 1014,
       "dollar_price:narrative_2017": 27,
       "dollar_price:city_table_truncated": 7,
       "dollar_price:short_city": 3
     },
     "dropped": {
-      "no_match": 817,
+      "no_match": 818,
       "phone_ad": 447,
       "empty": 411,
       "job_ad": 241,
@@ -78,11 +78,11 @@
       "dollariraqi",
       "iqborsa"
     ],
-    "city_day_rows": 9359,
-    "corroborated_rows": 3779,
+    "city_day_rows": 9362,
+    "corroborated_rows": 3780,
     "screened_rows": 15,
     "validation_days": 607,
-    "dataset_days": 1531,
-    "median_spread_pct_when_multi": 0.071
+    "dataset_days": 1532,
+    "median_spread_pct_when_multi": 0.074
   }
 }
