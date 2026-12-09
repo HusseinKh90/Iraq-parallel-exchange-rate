@@ -1,12 +1,12 @@
 {
   "dollariraqi": {
-    "posts": 6563,
-    "posts_with_readings": 4536,
-    "match_rate": 0.6911,
-    "readings": 12924,
-    "borsa_days": 1473,
+    "posts": 6564,
+    "posts_with_readings": 4537,
+    "match_rate": 0.6912,
+    "readings": 12927,
+    "borsa_days": 1474,
     "by_matcher": {
-      "dollariraqi:city_table": 4489,
+      "dollariraqi:city_table": 4490,
       "dollariraqi:direct_scale_2021": 41,
       "dollariraqi:general_market": 6
     },
@@ -20,13 +20,13 @@
     }
   },
   "iqborsa": {
-    "posts": 9385,
-    "posts_with_readings": 4807,
+    "posts": 9388,
+    "posts_with_readings": 4809,
     "match_rate": 0.5122,
-    "readings": 5420,
-    "borsa_days": 860,
+    "readings": 5422,
+    "borsa_days": 861,
     "by_matcher": {
-      "iqborsa:city_line": 3695,
+      "iqborsa:city_line": 3697,
       "iqborsa:bare_number": 403,
       "iqborsa:dollar_label": 397,
       "iqborsa:bare_buy_sell": 252,
@@ -35,7 +35,7 @@
       "iqborsa:buy_sell_block": 12
     },
     "dropped": {
-      "no_match": 3742,
+      "no_match": 3743,
       "breaking_news": 221,
       "gold_post": 142,
       "mailbag": 132,
@@ -49,13 +49,13 @@
     }
   },
   "dollar_price": {
-    "posts": 5590,
-    "posts_with_readings": 3545,
-    "match_rate": 0.6342,
-    "readings": 8733,
-    "borsa_days": 2082,
+    "posts": 5592,
+    "posts_with_readings": 3547,
+    "match_rate": 0.6343,
+    "readings": 8735,
+    "borsa_days": 2083,
     "by_matcher": {
-      "dollar_price:city_table": 2494,
+      "dollar_price:city_table": 2496,
       "dollar_price:city_buy_sell": 1014,
       "dollar_price:narrative_2017": 27,
       "dollar_price:city_table_truncated": 7,
@@ -78,11 +78,11 @@
       "dollariraqi",
       "iqborsa"
     ],
-    "city_day_rows": 9362,
-    "corroborated_rows": 3780,
+    "city_day_rows": 9367,
+    "corroborated_rows": 3781,
     "screened_rows": 15,
     "validation_days": 607,
-    "dataset_days": 1532,
-    "median_spread_pct_when_multi": 0.074
+    "dataset_days": 1534,
+    "median_spread_pct_when_multi": 0.071
   }
 }
