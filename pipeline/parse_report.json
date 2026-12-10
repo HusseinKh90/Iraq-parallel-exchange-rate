@@ -1,12 +1,12 @@
 {
   "dollariraqi": {
-    "posts": 6564,
-    "posts_with_readings": 4537,
+    "posts": 6565,
+    "posts_with_readings": 4538,
     "match_rate": 0.6912,
-    "readings": 12927,
+    "readings": 12932,
     "borsa_days": 1474,
     "by_matcher": {
-      "dollariraqi:city_table": 4490,
+      "dollariraqi:city_table": 4491,
       "dollariraqi:direct_scale_2021": 41,
       "dollariraqi:general_market": 6
     },
@@ -20,13 +20,13 @@
     }
   },
   "iqborsa": {
-    "posts": 9388,
-    "posts_with_readings": 4809,
-    "match_rate": 0.5122,
-    "readings": 5422,
-    "borsa_days": 861,
+    "posts": 9393,
+    "posts_with_readings": 4813,
+    "match_rate": 0.5124,
+    "readings": 5426,
+    "borsa_days": 862,
     "by_matcher": {
-      "iqborsa:city_line": 3697,
+      "iqborsa:city_line": 3701,
       "iqborsa:bare_number": 403,
       "iqborsa:dollar_label": 397,
       "iqborsa:bare_buy_sell": 252,
@@ -35,7 +35,7 @@
       "iqborsa:buy_sell_block": 12
     },
     "dropped": {
-      "no_match": 3743,
+      "no_match": 3744,
       "breaking_news": 221,
       "gold_post": 142,
       "mailbag": 132,
@@ -49,13 +49,13 @@
     }
   },
   "dollar_price": {
-    "posts": 5592,
-    "posts_with_readings": 3547,
-    "match_rate": 0.6343,
-    "readings": 8735,
-    "borsa_days": 2083,
+    "posts": 5596,
+    "posts_with_readings": 3550,
+    "match_rate": 0.6344,
+    "readings": 8738,
+    "borsa_days": 2084,
     "by_matcher": {
-      "dollar_price:city_table": 2496,
+      "dollar_price:city_table": 2499,
       "dollar_price:city_buy_sell": 1014,
       "dollar_price:narrative_2017": 27,
       "dollar_price:city_table_truncated": 7,
@@ -66,7 +66,7 @@
       "phone_ad": 447,
       "empty": 411,
       "job_ad": 241,
-      "discarded_city": 118,
+      "discarded_city": 119,
       "self_promo": 6,
       "product_ad": 3,
       "campaign": 1
@@ -78,8 +78,8 @@
       "dollariraqi",
       "iqborsa"
     ],
-    "city_day_rows": 9367,
-    "corroborated_rows": 3781,
+    "city_day_rows": 9369,
+    "corroborated_rows": 3784,
     "screened_rows": 15,
     "validation_days": 607,
     "dataset_days": 1534,
