@@ -20,13 +20,13 @@
     }
   },
   "iqborsa": {
-    "posts": 9399,
-    "posts_with_readings": 4816,
+    "posts": 9401,
+    "posts_with_readings": 4817,
     "match_rate": 0.5124,
-    "readings": 5429,
+    "readings": 5430,
     "borsa_days": 863,
     "by_matcher": {
-      "iqborsa:city_line": 3704,
+      "iqborsa:city_line": 3705,
       "iqborsa:bare_number": 403,
       "iqborsa:dollar_label": 397,
       "iqborsa:bare_buy_sell": 252,
@@ -37,7 +37,7 @@
     "dropped": {
       "no_match": 3747,
       "breaking_news": 221,
-      "gold_post": 142,
+      "gold_post": 143,
       "mailbag": 132,
       "attributed_news": 108,
       "discarded_city": 79,
@@ -49,9 +49,9 @@
     }
   },
   "dollar_price": {
-    "posts": 5596,
+    "posts": 5597,
     "posts_with_readings": 3550,
-    "match_rate": 0.6344,
+    "match_rate": 0.6343,
     "readings": 8738,
     "borsa_days": 2084,
     "by_matcher": {
@@ -65,7 +65,7 @@
       "no_match": 818,
       "phone_ad": 447,
       "empty": 411,
-      "job_ad": 241,
+      "job_ad": 242,
       "discarded_city": 119,
       "self_promo": 6,
       "product_ad": 3,
