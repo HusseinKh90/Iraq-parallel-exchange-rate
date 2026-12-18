@@ -1,5 +1,7 @@
 # Parallel-market USD/IQD daily series
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=iraq-dollar-rate)
+
 **[العربية](README.ar.md)** | English
 
 An open dataset and dashboard tracking the **parallel-market** US-dollar exchange rate in Iraq. This project automatically monitors public channels to provide the daily street rates that the Central Bank of Iraq no longer publishes.
