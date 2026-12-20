@@ -1,12 +1,12 @@
 {
   "dollariraqi": {
-    "posts": 6575,
-    "posts_with_readings": 4548,
-    "match_rate": 0.6917,
-    "readings": 12963,
-    "borsa_days": 1480,
+    "posts": 6576,
+    "posts_with_readings": 4549,
+    "match_rate": 0.6918,
+    "readings": 12966,
+    "borsa_days": 1481,
     "by_matcher": {
-      "dollariraqi:city_table": 4501,
+      "dollariraqi:city_table": 4502,
       "dollariraqi:direct_scale_2021": 41,
       "dollariraqi:general_market": 6
     },
@@ -20,13 +20,13 @@
     }
   },
   "iqborsa": {
-    "posts": 9418,
-    "posts_with_readings": 4828,
-    "match_rate": 0.5126,
-    "readings": 5441,
-    "borsa_days": 868,
+    "posts": 9424,
+    "posts_with_readings": 4832,
+    "match_rate": 0.5127,
+    "readings": 5445,
+    "borsa_days": 869,
     "by_matcher": {
-      "iqborsa:city_line": 3716,
+      "iqborsa:city_line": 3720,
       "iqborsa:bare_number": 403,
       "iqborsa:dollar_label": 397,
       "iqborsa:bare_buy_sell": 252,
@@ -35,7 +35,7 @@
       "iqborsa:buy_sell_block": 12
     },
     "dropped": {
-      "no_match": 3753,
+      "no_match": 3755,
       "breaking_news": 221,
       "gold_post": 143,
       "mailbag": 132,
@@ -49,13 +49,13 @@
     }
   },
   "dollar_price": {
-    "posts": 5612,
-    "posts_with_readings": 3561,
-    "match_rate": 0.6345,
-    "readings": 8749,
-    "borsa_days": 2089,
+    "posts": 5613,
+    "posts_with_readings": 3562,
+    "match_rate": 0.6346,
+    "readings": 8750,
+    "borsa_days": 2090,
     "by_matcher": {
-      "dollar_price:city_table": 2510,
+      "dollar_price:city_table": 2511,
       "dollar_price:city_buy_sell": 1014,
       "dollar_price:narrative_2017": 27,
       "dollar_price:city_table_truncated": 7,
@@ -78,11 +78,11 @@
       "dollariraqi",
       "iqborsa"
     ],
-    "city_day_rows": 9387,
-    "corroborated_rows": 3792,
+    "city_day_rows": 9390,
+    "corroborated_rows": 3793,
     "screened_rows": 15,
     "validation_days": 607,
-    "dataset_days": 1540,
+    "dataset_days": 1541,
     "median_spread_pct_when_multi": 0.071
   }
 }
