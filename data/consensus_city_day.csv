@@ -9389,3 +9389,6 @@ date,city,n_sources,n_used,consensus_open,consensus_close,min_close,max_close,sp
 2026-12-20,baghdad_generic,3,3,1686.83,1686.5,1684.5,1689.0,4.5,0.267,,dollar_price:1686|dollariraqi:1689|iqborsa:1684.5
 2026-12-20,basra,1,1,1689.0,1689.0,1689.0,1689.0,0.0,0.0,,dollariraqi:1689
 2026-12-20,erbil,1,1,1689.5,1689.5,1689.5,1689.5,0.0,0.0,,dollariraqi:1689.5
+2026-12-21,baghdad_generic,3,3,1684.0,1683.17,1682.5,1684.0,1.5,0.089,,dollar_price:1684|dollariraqi:1683|iqborsa:1682.5
+2026-12-21,basra,1,1,1683.5,1683.5,1683.5,1683.5,0.0,0.0,,dollariraqi:1683.5
+2026-12-21,erbil,1,1,1685.0,1685.0,1685.0,1685.0,0.0,0.0,,dollariraqi:1685

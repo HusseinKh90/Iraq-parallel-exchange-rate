@@ -4,9 +4,9 @@
     "mode": "update",
     "pages": 2,
     "added": 1,
-    "total": 6576,
+    "total": 6577,
     "first_date": "2020-12-01",
-    "last_date": "2026-12-20",
+    "last_date": "2026-12-21",
     "stop_reason": "caught up with cache",
     "path": "pipeline/raw/dollariraqi.jsonl"
   },
@@ -14,10 +14,10 @@
     "channel": "iqborsa",
     "mode": "update",
     "pages": 2,
-    "added": 6,
-    "total": 9424,
+    "added": 4,
+    "total": 9428,
     "first_date": "2023-06-17",
-    "last_date": "2026-12-20",
+    "last_date": "2026-12-22",
     "stop_reason": "caught up with cache",
     "path": "pipeline/raw/iqborsa.jsonl"
   },
@@ -26,9 +26,9 @@
     "mode": "update",
     "pages": 2,
     "added": 1,
-    "total": 5613,
+    "total": 5614,
     "first_date": "2017-03-21",
-    "last_date": "2026-12-20",
+    "last_date": "2026-12-21",
     "stop_reason": "caught up with cache",
     "path": "pipeline/raw/dollar_price.jsonl"
   }
