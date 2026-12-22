@@ -1,12 +1,12 @@
 {
   "dollariraqi": {
-    "posts": 6577,
-    "posts_with_readings": 4550,
-    "match_rate": 0.6918,
-    "readings": 12969,
-    "borsa_days": 1482,
+    "posts": 6578,
+    "posts_with_readings": 4551,
+    "match_rate": 0.6919,
+    "readings": 12972,
+    "borsa_days": 1483,
     "by_matcher": {
-      "dollariraqi:city_table": 4503,
+      "dollariraqi:city_table": 4504,
       "dollariraqi:direct_scale_2021": 41,
       "dollariraqi:general_market": 6
     },
@@ -20,13 +20,13 @@
     }
   },
   "iqborsa": {
-    "posts": 9428,
-    "posts_with_readings": 4834,
-    "match_rate": 0.5127,
-    "readings": 5447,
-    "borsa_days": 870,
+    "posts": 9433,
+    "posts_with_readings": 4837,
+    "match_rate": 0.5128,
+    "readings": 5450,
+    "borsa_days": 871,
     "by_matcher": {
-      "iqborsa:city_line": 3722,
+      "iqborsa:city_line": 3725,
       "iqborsa:bare_number": 403,
       "iqborsa:dollar_label": 397,
       "iqborsa:bare_buy_sell": 252,
@@ -35,7 +35,7 @@
       "iqborsa:buy_sell_block": 12
     },
     "dropped": {
-      "no_match": 3757,
+      "no_match": 3759,
       "breaking_news": 221,
       "gold_post": 143,
       "mailbag": 132,
@@ -49,9 +49,9 @@
     }
   },
   "dollar_price": {
-    "posts": 5614,
+    "posts": 5615,
     "posts_with_readings": 3563,
-    "match_rate": 0.6347,
+    "match_rate": 0.6346,
     "readings": 8751,
     "borsa_days": 2091,
     "by_matcher": {
@@ -62,7 +62,7 @@
       "dollar_price:short_city": 3
     },
     "dropped": {
-      "no_match": 819,
+      "no_match": 820,
       "phone_ad": 447,
       "empty": 411,
       "job_ad": 243,
@@ -78,11 +78,11 @@
       "dollariraqi",
       "iqborsa"
     ],
-    "city_day_rows": 9393,
-    "corroborated_rows": 3794,
+    "city_day_rows": 9396,
+    "corroborated_rows": 3795,
     "screened_rows": 15,
     "validation_days": 607,
-    "dataset_days": 1542,
+    "dataset_days": 1543,
     "median_spread_pct_when_multi": 0.071
   }
 }
