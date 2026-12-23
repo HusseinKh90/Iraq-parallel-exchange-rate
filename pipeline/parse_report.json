@@ -1,12 +1,12 @@
 {
   "dollariraqi": {
-    "posts": 6578,
-    "posts_with_readings": 4551,
+    "posts": 6580,
+    "posts_with_readings": 4553,
     "match_rate": 0.6919,
-    "readings": 12972,
-    "borsa_days": 1483,
+    "readings": 12978,
+    "borsa_days": 1484,
     "by_matcher": {
-      "dollariraqi:city_table": 4504,
+      "dollariraqi:city_table": 4506,
       "dollariraqi:direct_scale_2021": 41,
       "dollariraqi:general_market": 6
     },
@@ -20,13 +20,13 @@
     }
   },
   "iqborsa": {
-    "posts": 9433,
-    "posts_with_readings": 4837,
+    "posts": 9436,
+    "posts_with_readings": 4839,
     "match_rate": 0.5128,
-    "readings": 5450,
-    "borsa_days": 871,
+    "readings": 5452,
+    "borsa_days": 872,
     "by_matcher": {
-      "iqborsa:city_line": 3725,
+      "iqborsa:city_line": 3727,
       "iqborsa:bare_number": 403,
       "iqborsa:dollar_label": 397,
       "iqborsa:bare_buy_sell": 252,
@@ -35,7 +35,7 @@
       "iqborsa:buy_sell_block": 12
     },
     "dropped": {
-      "no_match": 3759,
+      "no_match": 3760,
       "breaking_news": 221,
       "gold_post": 143,
       "mailbag": 132,
@@ -49,13 +49,13 @@
     }
   },
   "dollar_price": {
-    "posts": 5615,
-    "posts_with_readings": 3563,
+    "posts": 5616,
+    "posts_with_readings": 3564,
     "match_rate": 0.6346,
-    "readings": 8751,
-    "borsa_days": 2091,
+    "readings": 8752,
+    "borsa_days": 2092,
     "by_matcher": {
-      "dollar_price:city_table": 2512,
+      "dollar_price:city_table": 2513,
       "dollar_price:city_buy_sell": 1014,
       "dollar_price:narrative_2017": 27,
       "dollar_price:city_table_truncated": 7,
@@ -78,11 +78,11 @@
       "dollariraqi",
       "iqborsa"
     ],
-    "city_day_rows": 9396,
-    "corroborated_rows": 3795,
+    "city_day_rows": 9399,
+    "corroborated_rows": 3796,
     "screened_rows": 15,
     "validation_days": 607,
-    "dataset_days": 1543,
-    "median_spread_pct_when_multi": 0.071
+    "dataset_days": 1544,
+    "median_spread_pct_when_multi": 0.074
   }
 }
