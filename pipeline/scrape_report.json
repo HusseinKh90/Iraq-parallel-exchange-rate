@@ -14,10 +14,10 @@
     "channel": "iqborsa",
     "mode": "update",
     "pages": 2,
-    "added": 6,
-    "total": 9442,
+    "added": 2,
+    "total": 9444,
     "first_date": "2023-06-17",
-    "last_date": "2026-12-24",
+    "last_date": "2026-12-25",
     "stop_reason": "caught up with cache",
     "path": "pipeline/raw/iqborsa.jsonl"
   },
@@ -26,9 +26,9 @@
     "mode": "update",
     "pages": 2,
     "added": 1,
-    "total": 5617,
+    "total": 5618,
     "first_date": "2017-03-21",
-    "last_date": "2026-12-24",
+    "last_date": "2026-12-25",
     "stop_reason": "caught up with cache",
     "path": "pipeline/raw/dollar_price.jsonl"
   }
