@@ -1,12 +1,12 @@
 {
   "dollariraqi": {
-    "posts": 6580,
-    "posts_with_readings": 4553,
-    "match_rate": 0.6919,
-    "readings": 12978,
+    "posts": 6581,
+    "posts_with_readings": 4554,
+    "match_rate": 0.692,
+    "readings": 12981,
     "borsa_days": 1484,
     "by_matcher": {
-      "dollariraqi:city_table": 4506,
+      "dollariraqi:city_table": 4507,
       "dollariraqi:direct_scale_2021": 41,
       "dollariraqi:general_market": 6
     },
@@ -20,13 +20,13 @@
     }
   },
   "iqborsa": {
-    "posts": 9444,
-    "posts_with_readings": 4842,
-    "match_rate": 0.5127,
-    "readings": 5455,
+    "posts": 9450,
+    "posts_with_readings": 4844,
+    "match_rate": 0.5126,
+    "readings": 5457,
     "borsa_days": 873,
     "by_matcher": {
-      "iqborsa:city_line": 3730,
+      "iqborsa:city_line": 3732,
       "iqborsa:bare_number": 403,
       "iqborsa:dollar_label": 397,
       "iqborsa:bare_buy_sell": 252,
@@ -35,27 +35,27 @@
       "iqborsa:buy_sell_block": 12
     },
     "dropped": {
-      "no_match": 3765,
-      "breaking_news": 221,
+      "no_match": 3767,
+      "breaking_news": 222,
       "gold_post": 143,
       "mailbag": 132,
       "attributed_news": 108,
       "discarded_city": 79,
       "cross_promo": 74,
-      "empty": 69,
+      "empty": 70,
       "subscriber_milestone": 7,
       "wire_copy": 3,
       "historical_comparison": 1
     }
   },
   "dollar_price": {
-    "posts": 5618,
-    "posts_with_readings": 3565,
+    "posts": 5622,
+    "posts_with_readings": 3568,
     "match_rate": 0.6346,
-    "readings": 8753,
+    "readings": 8756,
     "borsa_days": 2093,
     "by_matcher": {
-      "dollar_price:city_table": 2514,
+      "dollar_price:city_table": 2517,
       "dollar_price:city_buy_sell": 1014,
       "dollar_price:narrative_2017": 27,
       "dollar_price:city_table_truncated": 7,
@@ -66,7 +66,7 @@
       "phone_ad": 447,
       "empty": 411,
       "job_ad": 244,
-      "discarded_city": 121,
+      "discarded_city": 122,
       "self_promo": 6,
       "product_ad": 3,
       "campaign": 1
