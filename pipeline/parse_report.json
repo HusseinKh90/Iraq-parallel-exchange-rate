@@ -49,9 +49,9 @@
     }
   },
   "dollar_price": {
-    "posts": 5641,
+    "posts": 5642,
     "posts_with_readings": 3581,
-    "match_rate": 0.6348,
+    "match_rate": 0.6347,
     "readings": 8769,
     "borsa_days": 2098,
     "by_matcher": {
@@ -65,7 +65,7 @@
       "no_match": 821,
       "phone_ad": 447,
       "empty": 412,
-      "job_ad": 244,
+      "job_ad": 245,
       "discarded_city": 126,
       "self_promo": 6,
       "product_ad": 3,
